@@ -16,3 +16,9 @@ __0.1 genutzte Namensräume__
 - `using System.Xml;` XmlDocument, Reader
 - `using System.Collections.Generic;` Listen
 - `using System.IO;` Zum schreiben von Dateien
+
+
+__0.2 Compilieren__
+Linux: 
+- Compilieren mit `mcs main.cs`
+- Ausführen mit `./main.exe`
