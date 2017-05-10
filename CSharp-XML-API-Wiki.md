@@ -14,11 +14,11 @@ __win7:__  .NET Framework
 - XML Datein (eine Kopie von __database_programmes__ und __database_people__)
 
 
-__0.1.1. Linux:__
+__0.1.1. linux:__
 - Compilieren mit `mcs main.cs`
 - Ausführen mit `./main.exe`
 
-__0.1.2. Windows:__
+__0.1.2. win7:__
 -  .NET Framework installieren oder schauen ob schon installiert
 - /Program Files (x86)/MSBuild/`14.0`/Bin  `je nach Version`
 - Kopiere den Ordner /Bin ins Verzeichnis
