@@ -20,11 +20,12 @@ __0.1 genutzte Namensräume__
 
 
 __0.2 Compilieren__
-Linux: 
+
+__0.2.1. Linux:__
 - Compilieren mit `mcs main.cs`
 - Ausführen mit `./main.exe`
 
-Windows:
+__0.2.2. Windows:__
 - /Program Files (x86)/MSBuild/`14.0`/Bin  `je nach Version`
 - Kopiere den Ordner /Bin ins Verzeichniss 
 
