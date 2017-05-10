@@ -26,7 +26,7 @@ __0.1.2. win7:__
 ![Screenshot](http://up.picr.de/29159586jk.png)
 
 
-__0.1.3 Ausführen unter Win7 (youtube link)__
+__0.1.3. Ausführen unter Win7 (youtube link)__
 
 
 <a href='https://youtu.be/oe26inYZzuY' target='_blank'>![](http://up.picr.de/29158906oq.jpg)<a/>
