@@ -4,7 +4,7 @@ __0. Vorbereitung__
 
 Umsetzung in C#. Wir brauchen einen C#-Compiler. Linux: `sudo apt install mono-mcs`
 
-- Ein Verzeichniss angelegt.
+- Ein Verzeichnis angelegt.
 - Eine Dateiname.cs erstellen und den Scource reinkopieren oder runterladen.
 - Internetverbindung (API).
 - XML Datei (unter xml).
@@ -28,7 +28,7 @@ __0.2.1. Linux:__
 __0.2.2. Windows:__
 -  .NET Framework installieren oder schauen ob schon installiert
 - /Program Files (x86)/MSBuild/`14.0`/Bin  `je nach Version`
-- Kopiere den Ordner /Bin ins Verzeichniss 
+- Kopiere den Ordner /Bin ins Verzeichnis
 
 ![Screenshot](http://up.picr.de/29159586jk.png)
 
