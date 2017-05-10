@@ -23,6 +23,7 @@ __0.2 Compilieren__
 Linux: 
 - Compilieren mit `mcs main.cs`
 - Ausführen mit `./main.exe`
+
 Windows:
 - /Program Files (x86)/MSBuild/`14.0`/Bin  `je nach Version`
 - Kopiere den Ordner /Bin ins Verzeichniss 
