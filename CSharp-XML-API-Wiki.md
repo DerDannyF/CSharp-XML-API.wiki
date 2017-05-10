@@ -2,12 +2,16 @@
 
 __0. Vorbereitung__
 
-Umsetzung in C#. Wir brauchen einen C#-Compiler. Linux: `sudo apt install mono-mcs`
+Umsetzung in C#. Wir brauchen einen C#-Compiler. 
+
+__linux:__ `sudo apt install mono-mcs`
+__win7:__  .NET Framework
 
 - Ein Verzeichnis angelegt.
-- Eine Dateiname.cs erstellen und den Scource reinkopieren oder runterladen.
-- Internetverbindung (API).
-- XML Datei (unter xml).
+- in das Verzeichnis müssen [`/cache`](https://drive.google.com/file/d/0B82ExpNWhsiCMnYxWTR0cTJaV2s/view?usp=sharing) und [`/cache2`](https://drive.google.com/file/d/0B82ExpNWhsiCWjFzUERPajdCNkk/view?usp=sharing)
+- filme.cs und personen.cs erstellen und den Scource reinkopieren oder runterladen.
+- Internetverbindung (API) ist nur nötig wenn man cache selbst laden oder erweitern will und
+- XML Datein (eine Kopie von __database_programmes__ und __database_people__)
 
 
 __0.1 genutzte Namensräume__
