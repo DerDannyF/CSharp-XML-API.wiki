@@ -26,6 +26,7 @@ __0.2.1. Linux:__
 - Ausführen mit `./main.exe`
 
 __0.2.2. Windows:__
+-  .NET Framework installieren oder schauen ob schon installiert
 - /Program Files (x86)/MSBuild/`14.0`/Bin  `je nach Version`
 - Kopiere den Ordner /Bin ins Verzeichniss 
 
