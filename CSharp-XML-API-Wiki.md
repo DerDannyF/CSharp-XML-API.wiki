@@ -11,7 +11,7 @@ __win7:__  .NET Framework
 - in das Verzeichnis müssen [`/cache`](https://drive.google.com/file/d/0B82ExpNWhsiCMnYxWTR0cTJaV2s/view?usp=sharing) und [`/cache2`](https://drive.google.com/file/d/0B82ExpNWhsiCWjFzUERPajdCNkk/view?usp=sharing)
 - filme.cs und personen.cs erstellen und den Scource reinkopieren oder runterladen.
 - Internetverbindung (API) ist nur nötig wenn man cache selbst laden oder erweitern will und
-- XML Datein (eine Kopie von __database_programmes__ und __database_people__)
+- XML Datein (eine Kopie von __database_programmes.xml__ und __database_people.xml__)
 
 
 __0.1.1. linux:__
