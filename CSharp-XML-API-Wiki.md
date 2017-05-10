@@ -24,4 +24,9 @@ Linux:
 - Compilieren mit `mcs main.cs`
 - Ausführen mit `./main.exe`
 
+__0.3 Ausführen unter Win7 (youtube link)
+
+
+<a href='https://youtu.be/oe26inYZzuY' target='_blank'>![](http://up.picr.de/29158906oq.jpg)<a/>
+
 [__Zurück zu CSharp-XML-API__](https://github.com/DerDannyF/CSharp-XML-API)
