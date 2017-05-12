@@ -5,6 +5,7 @@
 
 Titel: 
 - alles mit [TV Serie] im Titel  ![Screenshot](http://www.aya-forum.de/images/smilies/Haken.gif) __(done12.05.17)__
+- alles mit [TV-Serie] im Titel  ![Screenshot](http://www.aya-forum.de/images/smilies/Haken.gif) __(done12.05.17)__
 - alles mit [Kurzfilm] im Titel
 - Alles mit ,Der ,Die ,Das  ,The ,Eine ,Des im Titel  ![Screenshot](http://www.aya-forum.de/images/smilies/Haken.gif) __(done12.05.17)__
 
