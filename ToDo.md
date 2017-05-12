@@ -26,3 +26,8 @@ Bekannte Problem - Filme:
 - Bengi - Sein größter Abstieg
 - Nackt und verdammt
 - Micky, Donald & Goofy
+- Auch die kleinen wollen nach oben
+- Tim und Struppi und der Hai
+- Die 6 Unbesiegbaren
+- Heute ich morgen Du
+- Kampfgigant Der (ohne Komma)
