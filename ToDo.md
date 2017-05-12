@@ -27,7 +27,7 @@ Bekannte Problem - Filme:
 - Nackt und verdammt
 - Micky, Donald & Goofy
 - Auch die kleinen wollen nach oben
-- Tim und Struppi und der Hai
+- Tim und Struppi und der Hai   ![Screenshot](http://www.aya-forum.de/images/smilies/Haken.gif)
 - Die 6 Unbesiegbaren
 - Heute ich morgen Du
 - Kampfgigant Der (ohne Komma)
