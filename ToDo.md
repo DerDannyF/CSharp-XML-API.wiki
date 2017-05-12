@@ -12,9 +12,9 @@ Celebrities:
 - Wenn weniger Stars vorhanden als 6 ![Screenshot](http://www.aya-forum.de/images/smilies/Haken.gif) __(done12.05.17)__
 
 Beschreibung:
-- `"` und `<` und `>` in der Beschreibung
-- [Quellenangaben, italio]
-- "Filmdienst"
+- `"` und `<` und `>` in der Beschreibung ![Screenshot](http://www.aya-forum.de/images/smilies/Haken.gif) __(done12.05.17)__
+- [Quellenangaben, italio] ![Screenshot](http://www.aya-forum.de/images/smilies/Haken.gif) __(done12.05.17)__
+- "Filmdienst" ![Screenshot](http://www.aya-forum.de/images/smilies/Haken.gif) __(done12.05.17)__
 
 Bekannte Problem - Filme:
 - Die Augen des Wolfes
