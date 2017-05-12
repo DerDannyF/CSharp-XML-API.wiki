@@ -9,7 +9,7 @@ Titel:
 - Alles mit ,Der ,Die ,Das  ,The ,Eine ,Des im Titel  ![Screenshot](http://www.aya-forum.de/images/smilies/Haken.gif) __(done12.05.17)__
 
 Celebrities:
-- Wenn weniger Stars vorhanden als 6
+- Wenn weniger Stars vorhanden als 6 ![Screenshot](http://www.aya-forum.de/images/smilies/Haken.gif) __(done12.05.17)__
 
 Beschreibung:
 - `"` und `<` und `>` in der Beschreibung
