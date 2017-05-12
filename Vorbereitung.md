@@ -1,4 +1,3 @@
-[__Zurück zu CSharp-XML-API__](https://github.com/DerDannyF/CSharp-XML-API)
 
 __0. Vorbereitung__
 
@@ -40,6 +39,3 @@ __0.2. genutzte Namensräume__
 - `using System.Xml;` XmlDocument, Reader
 - `using System.Collections.Generic;` Listen
 - `using System.IO;` Zum schreiben von Dateien
-
-
-[__Zurück zu CSharp-XML-API__](https://github.com/DerDannyF/CSharp-XML-API)
