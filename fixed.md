@@ -1,6 +1,6 @@
 >Allgemein
 
-- MainGenre Doku => SubGenre = Kultur ![Screenshot](http://www.aya-forum.de/images/smilies/Haken.gif) __(done13.05.17)__
+- MainGenre Doku => SubGenre = Kultur (über "flags") ![Screenshot](http://www.aya-forum.de/images/smilies/Haken.gif) __(done13.05.17)__
 - omdbapi.com API ersetzen durch `/cache2`  ![Screenshot](http://www.aya-forum.de/images/smilies/Haken.gif) __(done10.05.17)__
 
 >Titel:
