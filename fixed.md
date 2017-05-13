@@ -8,7 +8,7 @@ Titel:
 Beschreibung:
 - "Jakob GmbH raus ![Screenshot](http://www.aya-forum.de/images/smilies/Haken.gif) 
 - Frank Trebbin raus ![Screenshot](http://www.aya-forum.de/images/smilies/Haken.gif) 
-- >Bunte Welt< raus ![Screenshot](http://www.aya-forum.de/images/smilies/Haken.gif) 
+- ">Bunte Welt<" raus ![Screenshot](http://www.aya-forum.de/images/smilies/Haken.gif) 
 - ARD fixed ![Screenshot](http://www.aya-forum.de/images/smilies/Haken.gif) 
 
 Balancing
