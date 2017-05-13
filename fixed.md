@@ -1,15 +1,26 @@
-__13.05.2017__
+>Allgemein
 
-Titel: 
-- kein Titel raus ![Screenshot](http://www.aya-forum.de/images/smilies/Haken.gif) 
-- [TV- Mini-Serie] raus ![Screenshot](http://www.aya-forum.de/images/smilies/Haken.gif) 
-- [Serial] raus ![Screenshot](http://www.aya-forum.de/images/smilies/Haken.gif) 
+- MainGenre Doku => SubGenre = Kultur ![Screenshot](http://www.aya-forum.de/images/smilies/Haken.gif) __(done13.05.17)__
+- omdbapi.com API ersetzen durch `/cache2`  ![Screenshot](http://www.aya-forum.de/images/smilies/Haken.gif) __(done10.05.17)__
 
-Beschreibung:
-- "Jakob GmbH raus ![Screenshot](http://www.aya-forum.de/images/smilies/Haken.gif) 
-- Frank Trebbin raus ![Screenshot](http://www.aya-forum.de/images/smilies/Haken.gif) 
-- ">Bunte Welt<" raus ![Screenshot](http://www.aya-forum.de/images/smilies/Haken.gif) 
-- ARD fixed ![Screenshot](http://www.aya-forum.de/images/smilies/Haken.gif) 
+>Titel:
 
-Balancing
-- MainGenre Doku => SubGenre = Kultur ![Screenshot](http://www.aya-forum.de/images/smilies/Haken.gif) 
+- kein Titel raus ![Screenshot](http://www.aya-forum.de/images/smilies/Haken.gif) __(done13.05.17)__
+- [TV- Mini-Serie] raus ![Screenshot](http://www.aya-forum.de/images/smilies/Haken.gif) __(done13.05.17)__
+- [Serial] raus ![Screenshot](http://www.aya-forum.de/images/smilies/Haken.gif) __(done13.05.17)__
+- alles mit [TV Serie] im Titel  ![Screenshot](http://www.aya-forum.de/images/smilies/Haken.gif) __(done12.05.17)__
+- alles mit [TV-Serie] im Titel  ![Screenshot](http://www.aya-forum.de/images/smilies/Haken.gif) __(done12.05.17)__
+- Alles mit ,Der ,Die ,Das  ,The ,Eine ,Des im Titel  ![Screenshot](http://www.aya-forum.de/images/smilies/Haken.gif) __(done12.05.17)__
+
+>Beschreibung:
+
+- "Jakob GmbH raus ![Screenshot](http://www.aya-forum.de/images/smilies/Haken.gif) __(done13.05.17)__
+- Frank Trebbin raus ![Screenshot](http://www.aya-forum.de/images/smilies/Haken.gif) __(done13.05.17)__
+- ">Bunte Welt<" raus ![Screenshot](http://www.aya-forum.de/images/smilies/Haken.gif) __(done13.05.17)__
+- ARD fixed ![Screenshot](http://www.aya-forum.de/images/smilies/Haken.gif) __(done13.05.17)__
+- `"` und `<` und `>` in der Beschreibung ![Screenshot](http://www.aya-forum.de/images/smilies/Haken.gif) __(done12.05.17)__
+- [Quellenangaben, italio] ![Screenshot](http://www.aya-forum.de/images/smilies/Haken.gif) __(done12.05.17)__
+- "Filmdienst" ![Screenshot](http://www.aya-forum.de/images/smilies/Haken.gif) __(done12.05.17)__
+
+>Celebrities:
+- Wenn weniger Stars vorhanden als 6 ![Screenshot](http://www.aya-forum.de/images/smilies/Haken.gif) __(done12.05.17)__
