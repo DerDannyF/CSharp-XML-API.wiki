@@ -22,6 +22,11 @@
 - `"` und `<` und `>` in der Beschreibung ![Screenshot](http://www.aya-forum.de/images/smilies/Haken.gif) __(done12.05.17)__
 - [Quellenangaben, italio] ![Screenshot](http://www.aya-forum.de/images/smilies/Haken.gif) __(done12.05.17)__
 - "Filmdienst" ![Screenshot](http://www.aya-forum.de/images/smilies/Haken.gif) __(done12.05.17)__
+- tvmovie.de, BamS, VCL  ![Screenshot](http://www.aya-forum.de/images/smilies/Haken.gif) __(done22.05.17)__
 
 >Celebrities:
 - Wenn weniger Stars vorhanden als 6 ![Screenshot](http://www.aya-forum.de/images/smilies/Haken.gif) __(done12.05.17)__
+- Regisseur nicht vorhanden![Screenshot](http://www.aya-forum.de/images/smilies/Haken.gif) __(done22.05.17)__
+
+
+
